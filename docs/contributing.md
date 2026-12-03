@@ -81,7 +81,7 @@ code), `mockCount=5000` (size of the shoot), `mockModels=missing`,
 `mockPack=ready` (`paused`, `failed`, `checkFailed`, `update`; absent by default), `mockDisk=low`
 (not enough space for the Maximum pack),
 `mockUpdate=available` (`offline`, `disabled`), `mockLang=en` (`fr`, `es`,
-`de`, `it`, `pt`, `nl`, `pl`, `sv`), `mockTheme=light` (`dark`, `system`),
+`de`, `it`, `pt`, `nl`, `pl`, `sv`, `zh`), `mockTheme=light` (`dark`, `system`),
 `mockSpeed=4` (a faster analysis). They are all read in
 `src/lib/api/mock/index.ts`. Licence keys typed in the mock: one starting
 with 0 is `invalidKey`, 1 `otherDevice`, 2 `revoked`; any other well-formed

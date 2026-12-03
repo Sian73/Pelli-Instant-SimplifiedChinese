@@ -32,6 +32,7 @@ describe('label names', () => {
     expect(labelNamesSample('fr')).toBe('Rouge, Jaune, Vert…')
     expect(labelNamesSample('de')).toBe('Rot, Gelb, Grün…')
     expect(labelName('purple', 'it')).toBe('Viola')
+    expect(labelName('red', 'zh')).toBe('红色')
     expect(labelName('none', 'en')).toBeNull()
   })
 
