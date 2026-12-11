@@ -52,12 +52,14 @@ export function PrecisionChoice() {
               className={cn('focus-ring glass glass-hover relative flex flex-col rounded-2xl p-3.5 text-left transition-[scale] duration-150 active:scale-[0.98]', active && 'glass-selected')}
             >
               <span className="flex items-center gap-2">
-                <span className={cn('flex size-7 items-center justify-center rounded-lg transition-[background-color,color] duration-300', active ? 'brand-fill' : 'bg-white/[0.06] text-default-500')}>
+                <span className={cn('flex size-7 shrink-0 items-center justify-center rounded-lg transition-[background-color,color] duration-300', active ? 'brand-fill' : 'bg-white/[0.06] text-default-500')}>
                   <Icon className="size-3.5" />
                 </span>
                 <span className="text-[13px] font-semibold text-foreground">{t(`settings.analysis.precision.${value}.title`)}</span>
+              </span>
+              <span className="mt-1.5 flex flex-wrap items-center gap-1.5">
                 {maximum && !plus && <PlusBadge />}
-                <span className="ml-auto rounded-full bg-white/[0.06] px-2 py-0.5 text-[10px] font-semibold text-default-500">
+                <span className="whitespace-nowrap rounded-full bg-white/[0.06] px-2 py-0.5 text-[10px] font-semibold text-default-500">
                   {maximum ? formatBytes(pack.sizeBytes) : t('settings.analysis.precision.free')}
                 </span>
               </span>

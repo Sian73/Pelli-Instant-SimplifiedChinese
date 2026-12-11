@@ -1,0 +1,6 @@
+{
+  "identifier": "io.pelli.instant.zhcn.qa",
+  "productName": "Pelli Instant QA",
+  "build": { "beforeDevCommand": "", "devUrl": "http://127.0.0.1:1420" },
+  "app": { "windows": [{ "label": "main", "title": "Pelli Instant QA", "width": 1280, "height": 800 }] }
+}

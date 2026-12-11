@@ -120,6 +120,9 @@ function PlusContent() {
  */
 function Showcase() {
   const t = useT()
+  const language = useLanguage()
+  const headline = t('plus.headline')
+  const breakAt = language === 'zh' ? headline.indexOf('，') + 1 : 0
   const reduce = useReducedMotion()
   const [index, setIndex] = useState(0)
   const [typed, setTyped] = useState(0)
@@ -155,7 +158,9 @@ function Showcase() {
       <div className="absolute inset-x-6 bottom-7">
         <PlusMark className="size-10 rounded-xl" />
         <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#c9c1ff]">{t('plus.name')}</p>
-        <h2 className="mt-1.5 text-balance text-[25px] font-semibold leading-[1.12] tracking-[-0.02em] text-white">{t('plus.headline')}</h2>
+        <h2 className="mt-1.5 text-balance text-[25px] font-semibold leading-[1.12] tracking-[-0.02em] text-white">
+          {breakAt > 0 ? <>{headline.slice(0, breakAt)}<br />{headline.slice(breakAt)}</> : headline}
+        </h2>
         <p className="mt-2.5 text-pretty text-[13px] leading-relaxed text-white/70">{t('plus.lead')}</p>
       </div>
     </aside>
